@@ -1,0 +1,1 @@
+ALTER TABLE "checkins" ADD CONSTRAINT "checkins_habit_day_unique" UNIQUE("habitId","checked_on");
